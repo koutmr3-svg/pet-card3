@@ -67,7 +67,7 @@
             height: 100%;
             position: relative;
             transform-style: preserve-3d;
-            animation: spinCard 7s linear infinite;
+             animation: spinCard 7s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
         }
 
         /* ★ここが重要：停止用のクラス */
@@ -76,7 +76,8 @@
         }
 
         @keyframes spinCard {
-            0% { transform: rotateY(0deg); }
+            0%   { transform: rotateY(0deg); }
+            50%  { transform: rotateY(180deg); } /* 点で指定する */
             100% { transform: rotateY(360deg); }
         }
 
@@ -154,7 +155,7 @@
         }
 
         .insta-btn { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
-        .tiktok-btn { background: #000; border: 2px solid #ff0050; box-shadow: 2px 2px 0px #00f2ea; }
+        .tiktok-btn { background: #000; border: 1.5px solid #ffffff; box-shadow: 2px 2px 0px #00f2ea; }
 
         @keyframes pulse {
             0% { transform: scale(1); }
